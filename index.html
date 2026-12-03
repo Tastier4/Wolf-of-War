@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gruppo Focaccina – Independent Game Studio</title>
+  <style>
+    :root {
+      --bg: #0e1015;
+      --card: #161a23;
+      --text: #e6e8ee;
+      --muted: #9aa3b2;
+      --accent: #6c8cff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1.25rem;
+    }
+    .container { max-width: 820px; margin: 0 auto; }
+    header { padding: 3rem 0 2rem; border-bottom: 1px solid #232836; }
+    .tag {
+      display: inline-block;
+      background: rgba(108, 140, 255, 0.15);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+    h1 { font-size: 2.2rem; line-height: 1.2; margin-bottom: 0.75rem; }
+    .subtitle { color: var(--muted); font-size: 1.1rem; }
+    section { margin: 2.5rem 0; }
+    h2 { font-size: 1.35rem; margin-bottom: 1rem; color: #ffffff; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid #232836;
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+    .card h3 { font-size: 1rem; margin-bottom: 0.4rem; color: var(--accent); }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #232836;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="tag">INDIE GAME STUDIO</span>
+      <h1>Gruppo Focaccina</h1>
+      <p class="subtitle">Crafting narrative-driven action-adventure games powered by Unreal Engine.</p>
+    </header>
+
+    <section>
+      <h2>Current Project: Wolf of War – Rebirth of a Wolf</h2>
+      <p style="color: var(--muted);">
+        Set across a vast, uncharted archipelago during the Golden Age of Piracy, this action-adventure title puts you at the helm of your own ship as you uncover a gripping tale of betrayal and lost treasure. Engage in fast-paced sword duels on land and tactical naval battles at sea, explore hidden islands, and upgrade your vessel and crew along the way. Planned for release on PC via Steam.
+      </p>
+    </section>
+
+    <section>
+      <h2>Core Pillars &amp; Tech</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Physics &amp; Science</h3>
+          <p>Physics-driven naval combat, realistic sailing dynamics, and environmental puzzles rooted in historical science and mechanics.</p>
+        </div>
+        <div class="card">
+          <h3>AI-Assisted Systems</h3>
+          <p>Integrating LLM-driven narrative tools, dynamic NPC dialogue systems, and procedural quest generation.</p>
+        </div>
+        <div class="card">
+          <h3>Engine &amp; Status</h3>
+          <p>Built with Unreal Engine for PC (Steam). Currently in active prototype and vertical slice development (2026).</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p><strong>Gruppo Focaccina</strong> — Based in Italy</p>
+      <p>Contact: <a href="mailto:info@gruppofocaccina-lupi.studio">info@gruppofocaccina-lupi.studio</a></p>
+    </footer>
+  </div>
+</body>
+</html>
