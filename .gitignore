@@ -1,0 +1,22 @@
+# File rigenerabili di Unreal Engine e dei plugin.
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# File generati per gli ambienti di sviluppo.
+.vs/
+.idea/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.xcodeproj/
+*.xcworkspace/
+*.VC.db
+*.VC.opendb
+*.suo
+
+# Cache del sistema operativo.
+.DS_Store
+Thumbs.db
