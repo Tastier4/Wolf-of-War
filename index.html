@@ -118,6 +118,37 @@ footer{padding:34px 0;color:var(--muted);font-size:.85rem;text-align:center;bord
 }
 :focus-visible{outline:2px solid var(--gold2);outline-offset:3px;border-radius:6px}
 </style>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;600;700&display=swap');
+:root{--bg:#111718;--bg2:#172120;--card:#202a27;--line:#69583b;--text:#f2e7d0;--muted:#c5b99f;--gold:#d5a954;--gold2:#f1d398;--sea:#a9b9a2;--radius:5px}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--text)}
+h1,h2,h3,.brand{font-family:'Cormorant Garamond',Georgia,serif}
+h2{font-size:clamp(2.4rem,4vw,3.8rem)}
+nav{background:rgba(18,23,21,.93);border-bottom:1px solid #6d5938}
+nav.solid{background:rgba(18,23,21,.97);border-color:#6d5938}
+.nav-in{gap:16px}
+.links{gap:20px;margin-left:auto}
+.language{display:flex;gap:8px;align-items:center;font-size:.8rem;white-space:nowrap}
+.language a{color:#e8c783;padding:6px;border:1px solid transparent}
+.language a[aria-current=page]{border-color:#a7864b;color:#fff4d8}
+.hero{background:linear-gradient(0deg,#111718 0%,transparent 42%,rgba(13,17,15,.55) 100%),linear-gradient(90deg,rgba(13,19,18,.97),rgba(17,25,24,.75) 46%,rgba(15,20,18,.18)),#101a25 url("assets/fortezza-cortile.jpg") center/cover no-repeat}
+.hero h1{font-size:clamp(4rem,9vw,8rem);letter-spacing:.015em;text-shadow:0 3px 25px #000}
+.hero .eyebrow,.eyebrow{color:#d9b976;letter-spacing:.2em}
+.hero p{color:#eee4d0}
+.btn{border-radius:3px;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem}
+.panel,.chap,.shot{background:linear-gradient(150deg,#27302a,#1a2422);border:1px solid #6d5a3d;box-shadow:0 12px 30px #0003}
+.chap{border-top:3px solid #b58f50}
+.chap h3{font-size:1.75rem;color:#f0d7a1}
+.story{background:linear-gradient(140deg,#1d2824,#131e1d);border-color:#554832}
+.quote{font-size:1.7rem;font-style:italic}
+.shot a{border-radius:4px 4px 0 0}
+.shot figcaption{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.35rem}
+section{scroll-margin-top:70px}
+@media(max-width:1000px){.links{gap:11px}.links a{font-size:.82rem}}
+@media(max-width:760px){.nav-in{justify-content:space-between}.burger{order:3}.language{margin-left:auto}.links{background:#18221f}.links a{font-size:1rem}}
+@media(max-width:600px){.hero{background-position:62% center}.hero h1{font-size:clamp(3.8rem,16vw,5.5rem)}}
+</style>
 </head>
 <body>
 
@@ -127,6 +158,7 @@ footer{padding:34px 0;color:var(--muted);font-size:.85rem;text-align:center;bord
       <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 10l14 12h20l14-12v26c0 12-10 20-24 20S8 48 8 36z" fill="#e8b64c"/><path d="M22 36l5 5h10l5-5" stroke="#0b1118" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="30" r="2.6" fill="#0b1118"/><circle cx="40" cy="30" r="2.6" fill="#0b1118"/></svg>
       Gruppo Focaccina
     </a>
+    <div class="language" aria-label="Lingua / Language"><a href="index.html" lang="it" aria-current="page">IT</a><a href="en.html" lang="en">EN</a></div>
     <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links">☰</button>
     <div class="links" id="links">
       <a href="#gioco">Il gioco</a>
